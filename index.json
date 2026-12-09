@@ -3,170 +3,170 @@
     {
       "code": "ar",
       "nativeName": "العربية",
-      "version": 15,
-      "file": "ar-15.zip",
-      "sha256": "1ff3bcca725f3990adab7b0acc2b433ca4dffdc8c4dee7d5cf852900b700fa45",
-      "size": 17713
+      "version": 16,
+      "file": "ar-16.zip",
+      "sha256": "8b1d29e26a332d6c56dbeb43c3afb5e81a494760ae535cb5253ecfa9c06990b9",
+      "size": 17742
     },
     {
       "code": "de",
       "nativeName": "Deutsch",
-      "version": 15,
-      "file": "de-15.zip",
-      "sha256": "8526585136c870249d6ff3333917d3fe7eed8ed777715144cc1ae013641f3a8a",
-      "size": 17161
+      "version": 16,
+      "file": "de-16.zip",
+      "sha256": "f5cfa114bb3619b8e348a22f1f805dbf8f350b7c306b03aa18b72f13de26000b",
+      "size": 17195
     },
     {
       "code": "el",
       "nativeName": "Ελληνικά",
-      "version": 15,
-      "file": "el-15.zip",
-      "sha256": "54fe72763e480d36dc6a23fad2e450a1a490ae5e6b3ea18a4ea53ada6f7d9da1",
-      "size": 20521
+      "version": 16,
+      "file": "el-16.zip",
+      "sha256": "4e736b2587152fe2785ebb0116ab1618a20cf18d37fdf69db75f2428cc1c29d3",
+      "size": 20568
     },
     {
       "code": "es",
       "nativeName": "Español",
-      "version": 16,
-      "file": "es-16.zip",
-      "sha256": "5f728533cf18e9228f6986d95ffa314b03955ab71e3e17b42f97c1b80257bcb7",
-      "size": 16617
+      "version": 17,
+      "file": "es-17.zip",
+      "sha256": "f0999e282a2779dbe1ecf057bc12611d78dfaf08f264b103545517fd932ba745",
+      "size": 16646
     },
     {
       "code": "fr",
       "nativeName": "Français",
-      "version": 15,
-      "file": "fr-15.zip",
-      "sha256": "abb3de1781901fefec6e1a87a704370ade495ccd11fd22e5f8c436555dda6a7b",
-      "size": 17156
+      "version": 16,
+      "file": "fr-16.zip",
+      "sha256": "8eb162573ad138a494914cc09a512ecc1f1aed4f0e60d21a8bfdda300fff6c27",
+      "size": 17186
     },
     {
       "code": "he",
       "nativeName": "עברית",
-      "version": 15,
-      "file": "he-15.zip",
-      "sha256": "3c8631f06449420b7cdcc873a519cee850900558af19e76998401f22468ce0db",
-      "size": 16871
+      "version": 16,
+      "file": "he-16.zip",
+      "sha256": "fea50fa13d7664ccb0bed901ffaa984963bd514f6ff6c72581ab5d01975427b9",
+      "size": 16900
     },
     {
       "code": "hi",
       "nativeName": "हिन्दी",
-      "version": 15,
-      "file": "hi-15.zip",
-      "sha256": "58816014f02560377e0e0c1d5e4d0328a4f55893f8c020fde5beeacb4a034f86",
-      "size": 19255
+      "version": 16,
+      "file": "hi-16.zip",
+      "sha256": "4e4f58193103de69f9226b87e4869a64aab25d0feddf37df9ee47518fdb1f391",
+      "size": 19294
     },
     {
       "code": "id",
       "nativeName": "Bahasa Indonesia",
-      "version": 15,
-      "file": "id-15.zip",
-      "sha256": "001b70212011256120781490ef7ba321aac2c4916702295ac098ca4dcc9322f3",
-      "size": 15521
+      "version": 16,
+      "file": "id-16.zip",
+      "sha256": "d38e5ce9471af717cb2d25f4e0b10cda37bab23bd8b939573cb753d1117a7dbe",
+      "size": 15552
     },
     {
       "code": "it",
       "nativeName": "Italiano",
-      "version": 15,
-      "file": "it-15.zip",
-      "sha256": "fc68a466b92b9163eeb73de5b9dd5b33405de347482d242e6dfe25f7b46efde6",
-      "size": 16542
+      "version": 16,
+      "file": "it-16.zip",
+      "sha256": "0781bea85c7e2b468403d8f8644827d291e0caa3a5310416bfa9da09fff3cfda",
+      "size": 16577
     },
     {
       "code": "ko",
       "nativeName": "한국어",
-      "version": 16,
-      "file": "ko-16.zip",
-      "sha256": "048e4f507775cacef10d497f9e0a7275410fecbf5390f446dc65b8a3c187b940",
-      "size": 16687
+      "version": 17,
+      "file": "ko-17.zip",
+      "sha256": "68177c0f4dd7a702746a582deb1931222f08671422ce765b868fb3228ba2fdbb",
+      "size": 16711
     },
     {
       "code": "nl",
       "nativeName": "Nederlands",
-      "version": 15,
-      "file": "nl-15.zip",
-      "sha256": "045cd16b966fe2dec415d1c0d287858be11de70b9f3e37d161b896a0ebbba072",
-      "size": 16247
+      "version": 16,
+      "file": "nl-16.zip",
+      "sha256": "1e8e186f099d6501eb0def1f2a4b311d7cd522980149a069ce3a4a8ef0f8909b",
+      "size": 16276
     },
     {
       "code": "pl",
       "nativeName": "Polski",
-      "version": 15,
-      "file": "pl-15.zip",
-      "sha256": "a900865df8e37d40b9918a4bc067072ca7125c6e1018a6ff11655efe7071c264",
-      "size": 17129
+      "version": 16,
+      "file": "pl-16.zip",
+      "sha256": "0f6b0f0f7158f90ee7dadacd6b9194114303d321c929807e4909ca4af32ae991",
+      "size": 17155
     },
     {
       "code": "pt",
       "nativeName": "Português",
-      "version": 15,
-      "file": "pt-15.zip",
-      "sha256": "bc60c73e4113aa4994391e5ae02d95e2ca3a265b9bb545449bc44a3a0984eb94",
-      "size": 16582
+      "version": 16,
+      "file": "pt-16.zip",
+      "sha256": "6c127e0c5c429c234dd8191b3556e3596d81fafadb2afb10ccebebc7ff44f4f5",
+      "size": 16610
     },
     {
       "code": "ru",
       "nativeName": "Русский",
-      "version": 15,
-      "file": "ru-15.zip",
-      "sha256": "65c504e9bd4be2d260824f4f67b72dd52d64cfa605faad8416ac1c4b6607aaae",
-      "size": 19633
+      "version": 16,
+      "file": "ru-16.zip",
+      "sha256": "381f154adbce9efdc48178d7dd0cf701e0118ebdfcf3cbcfaac0479dda3ca5b6",
+      "size": 19673
     },
     {
       "code": "sv",
       "nativeName": "Svenska",
-      "version": 15,
-      "file": "sv-15.zip",
-      "sha256": "7089a489a09a23dac319f0dd98466517939d0611ed39b63dd40c9d2b48f4b6f7",
-      "size": 16261
+      "version": 16,
+      "file": "sv-16.zip",
+      "sha256": "196ea026701ee4ec9f005f660a3c99862a98ea589595727baebef0dffb8194a0",
+      "size": 16289
     },
     {
       "code": "th",
       "nativeName": "ไทย",
-      "version": 15,
-      "file": "th-15.zip",
-      "sha256": "f9f25b5d71d728cb65564c94d064eddd370b17622971ce42113ea07ff751873c",
-      "size": 18673
+      "version": 16,
+      "file": "th-16.zip",
+      "sha256": "23159c627631dcab15ea6e46bac6344fddc8f25d189e034cfa378f3166a3c43f",
+      "size": 18711
     },
     {
       "code": "tr",
       "nativeName": "Türkçe",
-      "version": 15,
-      "file": "tr-15.zip",
-      "sha256": "31919cb3b27b58aa9796210a71631975263dab3e498f60d314df886bbc1b812e",
-      "size": 16582
+      "version": 16,
+      "file": "tr-16.zip",
+      "sha256": "32772fd6e41e40c05b4b1db8ff0eecc9f79ef212b514eb45d0496f816013f5d2",
+      "size": 16613
     },
     {
       "code": "uk",
       "nativeName": "Українська",
-      "version": 15,
-      "file": "uk-15.zip",
-      "sha256": "0971fb12c02530ac91bfc343ae699846e6c643d217c2385573b7666c95fdd977",
-      "size": 19593
+      "version": 16,
+      "file": "uk-16.zip",
+      "sha256": "3b0d30208b27ce3975d8cd74802157c1d5981b6d593fd96e3883042ae8e78007",
+      "size": 19619
     },
     {
       "code": "vi",
       "nativeName": "Tiếng Việt",
-      "version": 15,
-      "file": "vi-15.zip",
-      "sha256": "fae9e9007fc085a0700e4f062cff61788b3c7f621501eef9335257f78b19befb",
-      "size": 16379
+      "version": 16,
+      "file": "vi-16.zip",
+      "sha256": "0226750b083d38e3fef266590f15e5eeda3a601594b0544e88055d6790fd6786",
+      "size": 16406
     },
     {
       "code": "zh-Hans",
       "nativeName": "简体中文",
-      "version": 15,
-      "file": "zh-Hans-15.zip",
-      "sha256": "d2d7fd73effb62e68a3f83320b36da7bd2264a4fa752ee817a60ab8e87e3403a",
-      "size": 16065
+      "version": 16,
+      "file": "zh-Hans-16.zip",
+      "sha256": "d41d4ca6946e72d061c57b8ed02b7400b5078dba3284bd2e6a7049641a13b72d",
+      "size": 16092
     },
     {
       "code": "zh-Hant",
       "nativeName": "繁體中文",
-      "version": 15,
-      "file": "zh-Hant-15.zip",
-      "sha256": "942c3b2bb349369ff933fe1dd9f0416a8f60c8315da419d89f5a4c2ced112149",
-      "size": 16113
+      "version": 16,
+      "file": "zh-Hant-16.zip",
+      "sha256": "78798482dcf6a4d5be6eb14f7d7cbce06af37a54019ae348e52fddf96057440b",
+      "size": 16144
     }
   ]
 }

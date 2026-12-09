@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日々日記 サポート</title>
+<meta name="description" content="日々日記アプリのサポートページ。よくある質問とお問い合わせ先">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  :root {
+    --bg: #faf6ec; --surface: #ffffff; --ink: #2b211a; --ink-muted: #6b5a45;
+    --leather: #5c2a2a; --leather-deep: #3d1c1c; --gold: #b8944f; --border: #e6dcc6;
+    --notice-bg: #fff7e0; --notice-border: #d9b35c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1712; --surface: #241d16; --ink: #ece3d4; --ink-muted: #b8a98c;
+      --leather: #d9a7a7; --leather-deep: #e9c383; --gold: #e9c383; --border: #3a2f22;
+      --notice-bg: #332a16; --notice-border: #8a6a2a;
+    }
+  }
+  body { background: var(--bg); color: var(--ink); font-family: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif; line-height: 1.85; padding-inline: 20px; }
+  .page { max-width: 720px; margin: 0 auto; padding-block: 48px 80px; }
+  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 28px; color: var(--leather); }
+  .brand .mark { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: 1.05rem; border: 1.5px solid var(--gold); border-radius: 8px; padding: 4px 9px; letter-spacing: .04em; }
+  .brand .name { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 500; font-size: .95rem; color: var(--ink-muted); }
+  h1 { font-family: "Shippori Mincho", serif; font-weight: 700; font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.4; margin: 0 0 6px; color: var(--ink); }
+  .updated { font-size: .85rem; color: var(--ink-muted); margin-bottom: 28px; }
+  .lede { font-size: 1rem; color: var(--ink); margin-bottom: 32px; }
+  .notice { background: var(--notice-bg); border: 1px solid var(--notice-border); border-radius: 10px; padding: 14px 18px; font-size: .85rem; color: var(--ink); margin-bottom: 40px; line-height: 1.75; }
+  .notice strong { color: var(--leather-deep); }
+  section { margin-bottom: 34px; padding-top: 2px; }
+  h2 { font-family: "Zen Kaku Gothic New", sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--leather-deep); display: flex; align-items: baseline; gap: 10px; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  h2 .num { font-family: "Shippori Mincho", serif; font-weight: 600; color: var(--gold); font-size: .95rem; min-width: 1.4em; }
+  p { margin: 0 0 12px; font-size: .95rem; }
+  ul { margin: 0 0 12px; padding-left: 1.3em; font-size: .95rem; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--ink); font-weight: 700; }
+  .qa { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin-bottom: 12px; }
+  .qa h3 { font-size: .95rem; font-weight: 700; color: var(--leather-deep); margin: 0 0 6px; }
+  .qa p { margin: 0 0 8px; font-size: .92rem; }
+  .qa p:last-child { margin-bottom: 0; }
+  .qa a, section a { color: var(--leather-deep); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--gold); }
+  .contact-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; font-size: .9rem; color: var(--ink-muted); }
+  .contact-box a { color: var(--leather-deep); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--gold); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: .8rem; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="brand"><span class="mark">日々</span><span class="name">Daily Diary</span></div>
+  <h1>サポート</h1>
+  <p class="updated">最終更新日: 2026年12月9日</p>
+  <p class="lede">「日々日記」のご利用で困ったときのページです。よくある質問を先にご覧いただき、解決しないときは、メールでお問い合わせください。サポートはメールのみで承っています。</p>
+
+  <section id="contact">
+    <h2><span class="num">1</span>お問い合わせ</h2>
+    <p>メールでのみ受け付けています。いただいた順に確認してご返信しますが、お返事までお時間をいただくことがあります。</p>
+    <div class="contact-box">連絡先: <a href="mailto:dailydiary-support@googlegroups.com">dailydiary-support@googlegroups.com</a></div>
+    <p style="margin-top:14px">不具合のご連絡には、次の内容を添えていただけると、原因の確認が早く進みます。</p>
+    <ul>
+      <li>お使いの機種とOSのバージョン（例: iPhone、iOS）</li>
+      <li>アプリのバージョン（お分かりになる範囲で。端末の設定アプリの、アプリの一覧から「日々日記」を開くと確認できます）</li>
+      <li>何をしたときに、どうなったか（画面に出たメッセージがあれば、その文面も）</li>
+    </ul>
+    <p><strong>日記の内容（本文・写真など）は、メールに書かないでください。</strong>当方は、日記の内容を見る必要がありません。</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>よくある質問</h2>
+
+    <div class="qa">
+      <h3>機種変更で、日記を新しい端末に移したい</h3>
+      <p>これまでの端末の設定画面にある「バックアップ」で「バックアップを書き出す」を選び、できたファイルを新しい端末へ移します（AirDrop・クラウドドライブなど）。新しい端末にアプリを入れ、同じ「バックアップ」の「バックアップから復元する」でそのファイルを選んでください。</p>
+      <p>復元すると、その端末にある日記データは、バックアップの内容で上書きされます。</p>
+    </div>
+
+    <div class="qa">
+      <h3>日記のデータは、どこに保存されていますか</h3>
+      <p>お使いの端末の中にだけ保存されます。当方はサーバーを持たず、日記のデータを預かっていません。そのため、<strong>端末を紛失した場合や、アプリを削除した場合に、当方で日記を復元することはできません。</strong>大切な日記は、定期的にバックアップを書き出してください。</p>
+    </div>
+
+    <div class="qa">
+      <h3>クラウドバックアップとは何ですか</h3>
+      <p>設定画面の「クラウドバックアップ」は、任意の機能です。オンにすると、iPhoneではご自身のiCloud、Androidではご自身のGoogleドライブに、バックアップを保存します。保存先はあなたのアカウントの中だけで、当方のサーバーは通りません。「今すぐバックアップ」のほか、自動バックアップの間隔も選べます。</p>
+      <p>クラウドのバックアップから復元するときは、今の内容を先に「復元前バックアップ」として残してから復元します。</p>
+    </div>
+
+    <div class="qa">
+      <h3>アプリを開くときにロックをかけたい／ロックが外れない</h3>
+      <p>設定画面の「日記を開く前にロックする」をオンにすると、表紙をタップして日記を開くときに、Face ID／Touch ID（生体認証）を求めます。生体認証が使えないときのために、「予備のPINコード」（4〜6桁）も設定できます。生体認証に失敗したときは、PINコードの入力に切り替わります。</p>
+    </div>
+
+    <div class="qa">
+      <h3>日記の言語・表示する言語を増やしたい</h3>
+      <p>設定画面の「言語の追加」から、言語パックをダウンロードして言語を追加できます。追加した言語を削除すると、その言語はその端末から消えます。</p>
+    </div>
+
+    <div class="qa">
+      <h3>リマインド通知が届かない</h3>
+      <p>設定画面で「毎日リマインド通知を受け取る」がオンになっているか、また、端末の設定アプリで「日々日記」の通知が許可されているかを確認してください。その日にすでに記録がある場合は、通知は届きません。</p>
+    </div>
+
+    <div class="qa">
+      <h3>ホーム画面のウィジェットに、内容を出したくない</h3>
+      <p>設定画面で「日記の詳細をウィジェットに表示」「旅のしおりの詳細をウィジェットに表示」をオフにすると、ウィジェットには最小限の表示だけが出ます。「日記を開く前にロックする」がオンの間は、日記の一言・気分は、ウィジェットに表示されません。</p>
+    </div>
+
+    <div class="qa">
+      <h3>有料の「時候表紙」を購入したが、反映されない／機種変更後に使えない</h3>
+      <p>アプリの「時候表紙」の画面にある「購入を復元」を押してください。購入したときと同じApple ID（iPhone）／Googleアカウント（Android）で、ストアにサインインしている必要があります。</p>
+      <p>それでも反映されないときは、お手数ですが、同じ画面の「購入の記録」に出る取引番号を添えて、メールでお問い合わせください。</p>
+    </div>
+
+    <div class="qa">
+      <h3>購入の返金や、支払いについて</h3>
+      <p>支払いと返金は、Apple（App Store）／Google（Google Play）が管理しています。当方では、返金の可否の判断や、お支払いの記録の確認はできません。次の窓口をご利用ください。</p>
+      <ul>
+        <li>iPhone: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>（問題を報告）</li>
+        <li>Android: <a href="https://play.google.com/store/account/orderhistory">Google Playの注文履歴</a></li>
+      </ul>
+    </div>
+
+    <div class="qa">
+      <h3>アカウントや個人情報の削除を依頼したい</h3>
+      <p>本アプリにはアカウント登録がなく、日記のデータは端末の中にだけあります。アプリを削除すると、端末内のデータはすべて消えます。クラウドバックアップを使っていた場合は、ご自身のiCloud／Googleドライブにあるバックアップファイルを、削除してください。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>関連ページ</h2>
+    <ul>
+      <li><a href="./privacy.html">プライバシーポリシー</a></li>
+      <li><a href="./terms.html">利用規約</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 日々日記 / Daily Diary</footer>
+</div>
+</body>
+</html>
